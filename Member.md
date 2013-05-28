@@ -57,7 +57,7 @@ By default, JsonCls will look for JSON elements with the same names as the Pytho
 The `path` parameter accepts a string and allows you to go beyond the first level of element names.  The notation for `path` is:
 + *element* . *element* - Use `.` to indicate level.
 + *element* [] - Use `[]` to indicate a list of items.  Note that this will require the use of `islist`.
-+ *element* . \* - Use `*` to create a dict with each JSON element a Python key and the values assigned accordingly. See [all_keys](#all_keys---consume-all-json-elements) for details
++ *element* . \* - Use `*` to create a dict with each JSON element a Python key and the values assigned accordingly. See [all_keys](Member#all_keys---consume-all-json-elements) for details
 
 ###isprivate - Map into a private attribute
 Keep the established mapping rules, but allow the Python attribute to have the prepended '_' to indicate private attributes.

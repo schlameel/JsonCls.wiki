@@ -1,5 +1,5 @@
 #Mapper
-By default, [JsonCls](JsonCls) will map a [Member](Member) name to the JSON element.  A Mapper provides programmatic mapping of elements to attributes.  There are included Mappers like CamelMapper which maps camelCase to Python standard attribute names (e.g. - lastName <-> last_name).
+By default, [JsonCls](JsonCls) will map a [Member](Member) name to the JSON element.  A Mapper provides programmatic mapping of elements to attributes.  There are included Mappers like CamelMapper which maps camelCase to Python standard attribute names (e.g. - lastName <-> last_name). 
 To specify the Mapper, add a class attribute `_mapper`.
 	
 	json_str = '{ "firstName" : "John", "lastName" : "Cleese", "birthYear" : 1939 }'

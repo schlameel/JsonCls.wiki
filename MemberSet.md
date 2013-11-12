@@ -12,7 +12,7 @@ MemberSets act like filters on output of the JSON.  By default the `JsonCls.json
 
         def __init__(self, height, width, depth, color, texture):
             super(Box, self).__init__()
-            self.height = height
+            self.height = height 
             self.width = width
             self.depth = depth
             self.color = color

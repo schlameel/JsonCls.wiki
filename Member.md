@@ -36,7 +36,7 @@ In order to tell JsonCls what kind of object to map a JSON object to, use `Custo
         title = Member()
         author = CustomMember(cls=Author)
     
-###islist - for arrays
+###islist - For arrays
 To accept a list of items, set `islist` to `True`
     
     json_dct = { 'radians' : [ 1.2, 4.0, 5.5, 0.8 ] }

@@ -24,9 +24,9 @@ When `json()` receives an unnamed parameter or a parameter named 'json_in', the 
         actor = Member()
         film = Member()
 	
-    json_str = "{ 'name' : 'Dead Collector',
-                  'actor' : 'Eric Idle',
-                  'film' : 'Monty Python and the Holy Grail' }
+    json_str = '{ "name" : "Dead Collector", \
+                  "actor" : "Eric Idle",\
+                  "film" : "Monty Python and the Holy Grail" }'
     character = Character().json(json_str)
 	
 ####Output

@@ -22,10 +22,10 @@ Member is where much of the work takes place.  You can specify options to define
 ###cls and CustomMember
 In order to tell JsonCls what kind of object to map a JSON object to, use `CustomMember` and the `cls` parameter.
     
-    json_str = '{ "title" : "To Kill a Mockingbird",
-                  "author" : {
-                    "first" : "Harper",
-                    "last" : "Lee" }
+    json_str = '{ "title" : "To Kill a Mockingbird", \
+                  "author" : { \
+                    "first" : "Harper", \
+                    "last" : "Lee" } \
                  }'
     
     class Author(JsonCls):

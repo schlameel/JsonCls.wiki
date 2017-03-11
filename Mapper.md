@@ -54,10 +54,10 @@ In order to create a Mapper of your own, create a class that inherits Mapper and
 
     class ReverseMapper(Mapper):
         def toMember(self, s):
-            return s[::-1]
+            return s[::-1] # Reverses the string
 
         def toJson(self, s):
-            return s[::-1]
+            return s[::-1] # Reverses the string
     
     class Data(JsonCls):
         first = Member()

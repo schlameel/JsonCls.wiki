@@ -20,7 +20,7 @@ This will allow you to do the following:
 	
 Member is where much of the work takes place.  You can specify options to define how JsonCls maps the JSON to your objects.
 ###cls and CustomMember
-In order to tell JsonCls what kind of object to map a JSON object to, use `CustomMember` and the `cls` parameter.
+When a member is of a specific class, use `CustomMember` and the `cls` parameter to tell JsonCls what kind of object to map a JSON object to.
     
     json_str = '{ "title" : "To Kill a Mockingbird", \
                   "author" : { \

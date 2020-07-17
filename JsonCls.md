@@ -29,7 +29,7 @@ When `json()` receives an unnamed parameter or a parameter named 'json_in', the 
                   "film" : "Monty Python and the Holy Grail" }'
     character = Character().json(json_str)
 	
-####Output
+#### Output
 If `json()` is called without providing any JSON, it will return JSON, by default as an unformatted string.
 * as_dict (bool) - get the JSON back as a dict rather than as a string
 * indent (int) - format the JSON string and indent it by the specified amount

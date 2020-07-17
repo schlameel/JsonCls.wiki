@@ -14,9 +14,9 @@ When creating classes, inherit the JsonCls class.
 	class MyClass(JsonCls):
 		pass
 	
-###.json()
+### .json()
 The `json()` method provides both input and output.
-####Input
+#### Input
 When `json()` receives an unnamed parameter or a parameter named 'json_in', the provided JSON will be mapped into the object.  The supplied JSON can be a JSON string or a Python `dict` (which would be the output of `json.loads()`.  It is unnecessary to call `json.loads()` prior to calling `JsonCls.json()`).  JsonCls uses standard Python json package to decode a provided string and does not catch any Exceptions, so any errors in the provided JSON will be passed back to your application.  The returned value of `json(json_in)` is `self`, so you can do things like:
 	
     class Character(JsonCls):

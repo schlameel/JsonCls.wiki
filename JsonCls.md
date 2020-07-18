@@ -35,7 +35,7 @@ If `json()` is called without providing any JSON, it will return JSON, by defaul
 * indent (int) - format the JSON string and indent it by the specified amount
 * member_set - see [MemberSet](MemberSet)
 
-Examples
+### Examples
     
     from jsoncls import JsonCls, Member
     class Box(JsonCls):
